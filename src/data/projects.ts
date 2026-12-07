@@ -12,7 +12,7 @@ export type Projects = {
   repo?: string; // リポジトリURL
 };
 
-export const works: Work[] = [
+export const projects: Projects[] = [
   {
     id: "NOP8",
     title: "NOP8",
