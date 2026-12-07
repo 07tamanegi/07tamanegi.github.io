@@ -11,8 +11,8 @@ export const profile = {
     "こんにちは。電子工作でCPU作ったりプログラミングやったりしてます",
   ],
   facts: [
-    { label: "Place", value: "Tokyo/Japan" }
-    { label: "Age", value: "16" }
+    { label: "Place", value: "Tokyo/Japan" },
+    { label: "Age", value: "16" },
   ],
   email: "",
   links: [
