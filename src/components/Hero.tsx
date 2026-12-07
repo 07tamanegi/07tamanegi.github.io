@@ -12,8 +12,8 @@ export function Hero() {
         <p className="hero__tagline">{profile.tagline}</p>
         <p className="hero__intro">{profile.intro}</p>
         <div className="hero__actions">
-          <a className="btn btn--primary" href="#works">制作実績を見る</a>
-          <a className="btn btn--ghost" href="#contact">連絡する</a>
+          <a className="btn btn--primary" href="#about">プロフィールを見る</a>
+          <a className="btn btn--ghost" href="#projects">作品を見る</a>
         </div>
       </div>
     </section>
