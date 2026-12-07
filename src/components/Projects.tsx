@@ -1,4 +1,3 @@
-import { Projects } from "@/data/projects";
 import { withBase } from "@/lib/path";
 import { Section } from "./Section";
 import { Reveal } from "./Reveal";
