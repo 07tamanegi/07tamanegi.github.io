@@ -1,13 +1,13 @@
-import { works } from "@/data/projects";
+import { projects } from "@/data/projects";
 import { withBase } from "@/lib/path";
 import { Section } from "./Section";
 import { Reveal } from "./Reveal";
 
-export function Works() {
+export function Projects() {
   return (
     <Section id="projects" title="制作実績">
       <ul className="projects">
-        {works.map((w, i) => (
+        {projects.map((w, i) => (
           <li key={w.id}>
             <Reveal delay={(i % 2) * 80} className="projects__item">
               <article className="card">
