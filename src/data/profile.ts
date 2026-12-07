@@ -6,12 +6,15 @@ export const profile = {
   nameEn: "Tamanegi07",
   role: "student",
   tagline: "",
-  intro: "プログラミングとか電子工作に興味がある高校生です",
+  intro: "",
   about: [
-    "I'm high school student passionate about programming, electronics, ham radio.",
+    "プログラミングとか電子工作に興味がある高校生です",
   ],
-  facts: [{ label: "場所", value: "Tokyo/Japan" }],
-  email: "your-email@example.com",
+  facts: [
+    { label: "Place", value: "Tokyo/Japan" }
+    { label: "場所", value: "Tokyo/Japan" }
+  ],
+  email: "",
   links: [
     { label: "GitHub", url: "https://github.com/07tamanegi" },
     { label: "AtCoder", url: "https://atcoder.jp/users/tamanegi07" },
