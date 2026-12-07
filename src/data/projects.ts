@@ -1,6 +1,6 @@
 // 制作実績。image は public/ に置いたファイルへのパス（例: "/images/work-1.png"）。
 // 未設定の場合はプレースホルダー表示になります。
-export type Work = {
+export type Projects = {
   id: string;
   title: string;
   description: string;
