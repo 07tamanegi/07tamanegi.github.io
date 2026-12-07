@@ -9,8 +9,5 @@ export const site = {
 
 export const nav = [
   { id: "about", label: "プロフィール" },
-  { id: "skills", label: "スキル" },
-  { id: "works", label: "制作実績" },
-  { id: "activities", label: "活動" },
-  { id: "contact", label: "連絡" },
+  { id: "projects", label: "やってること" },
 ] as const;
