@@ -6,13 +6,13 @@ export const profile = {
   nameEn: "Tamanegi07",
   role: "student",
   tagline: "",
-  intro: "",
+  intro: "プログラミングとか電子工作に興味がある高校生です",
   about: [
-    "プログラミングとか電子工作に興味がある高校生です",
+    "こんにちは。電子工作でCPU作ったりプログラミングやったりしてます",
   ],
   facts: [
     { label: "Place", value: "Tokyo/Japan" }
-    { label: "場所", value: "Tokyo/Japan" }
+    { label: "Age", value: "16" }
   ],
   email: "",
   links: [
